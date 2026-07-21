@@ -128,7 +128,7 @@ class TestMonitoring(object):
         bn_ps = var_filter(cg.variables)
 
         if len(bn_ps) == 0:
-            logger.warn('No batch normalization parameters found - is' +
+            logger.warning('No batch normalization parameters found - is' +
                         ' batch normalization turned off?')
             self._bn = False
             self._counter = None
